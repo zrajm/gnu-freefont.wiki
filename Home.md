@@ -1,14 +1,13 @@
 # GNU FreeFont
 
-This repository is a direct GitHub mirror of the original GNU FreeFont SVN
-repo:
+This repository is a GitHub mirror of the SVN repo for [GNU FreeFont]:
 
     svn://svn.savannah.gnu.org/freefont/trunk/freefont
 
 Updates to the parent repository are pulled in weekly (on Mondays).
 
-I am not affiliated with the [GNU FreeFont project]. – I have, however, created
-a fork (called [GNU FreeFont SWL]) which includes the glyphs needed for writing
+I am not affiliated with GNU FreeFont. – I have, however, created a fork
+(called [GNU FreeFont SWL]) which includes the glyphs needed for writing
 [Swedish Sign Language transcription][transcription] (page in Swedish), a
 transcription system which have been in use by sign language researchers in
 Sweden since the 1970s. (GNU FreeFont SWL is used by *[Swedish Sign Language
@@ -20,7 +19,7 @@ to work with SVN while doing so.
 
 [Swedish Sign Language Lexicon]: https://teckensprakslexikon.su.se/
 [GNU FreeFont SWL]: https://github.com/zrajm/gnu-freefont-swl
-[GNU FreeFont project]: https://www.gnu.org/software/freefont/
+[GNU FreeFont]: https://www.gnu.org/software/freefont/
 [transcription]: https://zrajm.github.io/teckentranskription/intro.html
 
 ## Repository Cronjob
